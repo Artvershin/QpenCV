@@ -1,0 +1,15 @@
+# Ignore compiled Python files
+**/__pycache__/
+
+# Ignore images
+*.png
+*.jpg
+*.bmp
+*.tif
+*.webp
+images/
+
+# Ignore testing files
+test.ipynb
+tests.py
+

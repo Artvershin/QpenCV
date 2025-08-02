@@ -1,0 +1,1 @@
+My old PyQT project of creating a GUI over a OpenCV library
